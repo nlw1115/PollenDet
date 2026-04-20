@@ -1,0 +1,32 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "deploy", "deploy", "{6DEC682D-5F0D-1973-951C-0B9630672490}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "csharp", "csharp", "{4D77E90D-A652-B0BF-C938-60218EAD103A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PollenInferenceDemo", "deploy\csharp\PollenInferenceDemo\PollenInferenceDemo.csproj", "{B5FB46C4-6CC3-485C-3F04-934F25D22C9E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B5FB46C4-6CC3-485C-3F04-934F25D22C9E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5FB46C4-6CC3-485C-3F04-934F25D22C9E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5FB46C4-6CC3-485C-3F04-934F25D22C9E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5FB46C4-6CC3-485C-3F04-934F25D22C9E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{4D77E90D-A652-B0BF-C938-60218EAD103A} = {6DEC682D-5F0D-1973-951C-0B9630672490}
+		{B5FB46C4-6CC3-485C-3F04-934F25D22C9E} = {4D77E90D-A652-B0BF-C938-60218EAD103A}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {65240789-3384-46C5-B014-C5B0B35AE560}
+	EndGlobalSection
+EndGlobal

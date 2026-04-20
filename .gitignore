@@ -1,0 +1,17 @@
+artifacts/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.zip
+*.pt
